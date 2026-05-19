@@ -1,0 +1,47 @@
+{
+    "author": "axel.kark@gmail.com",
+    "dependencies": {
+        "@rebble/clay": "1.0.8"
+    },
+    "keywords": [],
+    "name": "limb",
+    "pebble": {
+        "capabilities": [
+            "configurable"
+        ],
+        "displayName": "Limb",
+        "enableMultiJS": true,
+        "messageKeys": [
+            "INVERT",
+            "COLOR_BG",
+            "COLOR_FG",
+            "COLOR_ACCENT",
+            "COLOR_TICK",
+            "HAND_PCT",
+            "TIP_VISIBLE",
+            "COLOR_TIP",
+            "CLOCK_R",
+            "CIRCLE_VISIBLE",
+            "DATE_VISIBLE"
+        ],
+        "projectType": "native",
+        "resources": {
+            "media": []
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "aplite",
+            "basalt",
+            "chalk",
+            "diorite",
+            "emery",
+            "gabbro",
+            "flint"
+        ],
+        "uuid": "0f80fbf4-266e-4071-a250-3150a67c4659",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "1.0.0"
+}
